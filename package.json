@@ -1,0 +1,41 @@
+{
+  "name": "seniortalk-ai-companion",
+  "version": "1.0.0",
+  "description": "AI Companion for Elderly People - SeniorTalk Implementation",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "dev": "python -m http.server 8000",
+    "build": "echo 'No build process needed for static site'",
+    "test": "echo 'No tests configured'"
+  },
+  "keywords": [
+    "ai",
+    "chatbot",
+    "elderly",
+    "companion",
+    "voice",
+    "accessibility",
+    "multilingual",
+    "senior-care"
+  ],
+  "author": "SeniorTalk Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/seniortalk/ai-companion"
+  },
+  "bugs": {
+    "url": "https://github.com/seniortalk/ai-companion/issues"
+  },
+  "homepage": "https://www.senior-talk.com/",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "devDependencies": {},
+  "dependencies": {},
+  "replit": {
+    "language": "html",
+    "run": "python -m http.server 8000"
+  }
+}

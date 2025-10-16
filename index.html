@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SeniorTalk - AI Companion for Elderly People</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" role="banner">
+        <div class="container">
+            <div class="logo">
+                <h1>SeniorTalk</h1>
+                <span class="tagline">AI Companion for Elderly People</span>
+            </div>
+            <nav class="nav" role="navigation" aria-label="Main navigation">
+                <a href="#features">Features</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <div class="header-actions">
+                <button class="btn btn-primary" onclick="startTrial()" aria-label="Start your free 30-day trial">Start Free 30-day Trial</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <main class="hero" role="main">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="highlight">AI companion</span><br>
+                    for elderly people
+                </h1>
+                <p class="hero-subtitle">
+                    Send voice or text on <strong>WhatsApp</strong>, <strong>FB Messenger</strong>, <strong>SMS</strong> or talk live by <strong>phone</strong>.
+                </p>
+                <p class="hero-description">
+                    Empowering seniors to live their best life with the help of our AI chatbot. In a natural way.
+                </p>
+                <div class="hero-actions">
+                    <button class="btn btn-primary btn-large" onclick="startTrial()" aria-label="Start your free journey with SeniorTalk">Start Your Journey For Free</button>
+                </div>
+                <div class="hero-options">
+                    <div class="option-card">
+                        <h3>For yourself</h3>
+                        <p>Get started in minutes.</p>
+                    </div>
+                    <div class="option-card">
+                        <h3>For someone else</h3>
+                        <p>You handle the payments, they enjoy the companionship.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="phone-mockup">
+                    <div class="phone-screen">
+                        <div class="chat-interface">
+                            <div class="chat-header">
+                                <div class="avatar">
+                                    <img src="https://via.placeholder.com/40x40/4A90E2/FFFFFF?text=M" alt="Mark">
+                                </div>
+                                <div class="chat-info">
+                                    <h4>Mark Davis</h4>
+                                    <span class="status">Online</span>
+                                </div>
+                            </div>
+                            <div class="chat-messages">
+                                <div class="message bot-message">
+                                    <p>Hello! How are you feeling today? I'd love to hear about your day.</p>
+                                </div>
+                                <div class="message user-message">
+                                    <p>Hi Mark! I'm doing well, thank you for asking.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Personas Section -->
+    <section class="personas" id="personas" aria-labelledby="personas-title">
+        <div class="container">
+            <h2 class="section-title" id="personas-title">AI Companions Tailored for the Elderly</h2>
+            <p class="section-subtitle">
+                Select a persona that best suits the needs and personality of you or your loved one. 
+                This will help tailor the bot's support and interaction style.
+            </p>
+            
+            <div class="personas-grid">
+                <div class="persona-card" onclick="selectPersona('mark')" role="button" tabindex="0" aria-label="Select Mark Davis persona - friendly middle-aged man who enjoys fishing and classic movies">
+                    <div class="persona-avatar">
+                        <img src="https://via.placeholder.com/80x80/4A90E2/FFFFFF?text=MD" alt="Mark Davis">
+                    </div>
+                    <h3>Mark Davis</h3>
+                    <p>Mark is a friendly middle-aged man who enjoys fishing and watching classic movies. He loves talking about the good old days.</p>
+                </div>
+
+                <div class="persona-card" onclick="selectPersona('jordan')">
+                    <div class="persona-avatar">
+                        <img src="https://via.placeholder.com/80x80/50C878/FFFFFF?text=JL" alt="Jordan Lee">
+                    </div>
+                    <h3>Jordan Lee</h3>
+                    <p>Jordan is an energetic young man who loves the outdoors and is passionate about technology.</p>
+                </div>
+
+                <div class="persona-card" onclick="selectPersona('ruth')">
+                    <div class="persona-avatar">
+                        <img src="https://via.placeholder.com/80x80/E91E63/FFFFFF?text=RG" alt="Ruth Goldstein">
+                    </div>
+                    <h3>Ruth Goldstein</h3>
+                    <p>Ruth is a kind and thoughtful elderly woman who loves sharing stories about her heritage and family.</p>
+                </div>
+
+                <div class="persona-card" onclick="selectPersona('david')">
+                    <div class="persona-avatar">
+                        <img src="https://via.placeholder.com/80x80/FF9800/FFFFFF?text=DT" alt="David Thompson">
+                    </div>
+                    <h3>David Thompson</h3>
+                    <p>David is a thoughtful middle-aged man with a passion for jazz and history.</p>
+                </div>
+
+                <div class="persona-card" onclick="selectPersona('emily')">
+                    <div class="persona-avatar">
+                        <img src="https://via.placeholder.com/80x80/9C27B0/FFFFFF?text=EC" alt="Emily Carter">
+                    </div>
+                    <h3>Emily Carter</h3>
+                    <p>Emily is a compassionate middle-aged woman with a love for gardening and classic literature.</p>
+                </div>
+
+                <div class="persona-card" onclick="selectPersona('margaret')">
+                    <div class="persona-avatar">
+                        <img src="https://via.placeholder.com/80x80/607D8B/FFFFFF?text=MO" alt="Margaret O'Connor">
+                    </div>
+                    <h3>Margaret O'Connor</h3>
+                    <p>Maggie is a cheerful elderly woman with a lifetime of stories. She enjoys knitting, baking, and reminiscing about the past.</p>
+                </div>
+
+                <div class="persona-card" onclick="selectPersona('samuel')">
+                    <div class="persona-avatar">
+                        <img src="https://via.placeholder.com/80x80/795548/FFFFFF?text=SJ" alt="Samuel Johnson">
+                    </div>
+                    <h3>Samuel Johnson</h3>
+                    <p>Sam is a wise and gentle elderly man with a lifetime of experiences. He enjoys jazz music, playing chess, and sharing wisdom.</p>
+                </div>
+
+                <div class="persona-card" onclick="selectPersona('aisha')">
+                    <div class="persona-avatar">
+                        <img src="https://via.placeholder.com/80x80/FF5722/FFFFFF?text=AP" alt="Aisha Patel">
+                    </div>
+                    <h3>Aisha Patel</h3>
+                    <p>Aisha is a bright and caring young woman with a love for cooking and helping others.</p>
+                </div>
+
+                <div class="persona-card" onclick="selectPersona('seniortalk')">
+                    <div class="persona-avatar">
+                        <img src="https://via.placeholder.com/80x80/2196F3/FFFFFF?text=ST" alt="SeniorTalk">
+                    </div>
+                    <h3>SeniorTalk</h3>
+                    <p>Basic chatbot. Knows almost everything, polite and informative like his colleagues. For those who aren't afraid of bots.</p>
+                </div>
+            </div>
+
+            <div class="personas-actions">
+                <button class="btn btn-secondary" onclick="requestNewPersona()">Request new persona</button>
+                <button class="btn btn-primary" onclick="startTrial()">Start Your Journey For Free</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chat Interface -->
+    <section class="chat-section" id="chat">
+        <div class="container">
+            <div class="chat-container">
+                <div class="chat-header">
+                    <div class="selected-persona" id="selectedPersona">
+                        <div class="persona-info">
+                            <div class="avatar">
+                                <img id="personaAvatar" src="https://via.placeholder.com/40x40/4A90E2/FFFFFF?text=M" alt="Selected Persona">
+                            </div>
+                            <div class="persona-details">
+                                <h3 id="personaName">Mark Davis</h3>
+                                <span class="status" id="personaStatus">Online</span>
+                            </div>
+                        </div>
+                        <div class="chat-controls">
+                            <button class="btn-icon" onclick="toggleVoiceMode()" id="voiceBtn">
+                                <i class="fas fa-microphone"></i>
+                            </button>
+                            <button class="btn-icon" onclick="clearChat()">
+                                <i class="fas fa-trash"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="chat-messages" id="chatMessages">
+                    <div class="message bot-message">
+                        <div class="message-content">
+                            <p>Hello! I'm Mark, your AI companion. I'm here to chat with you about anything you'd like. How are you feeling today?</p>
+                        </div>
+                        <div class="message-time">Just now</div>
+                    </div>
+                </div>
+
+                <div class="chat-input-container">
+                    <div class="chat-input">
+                        <textarea id="messageInput" placeholder="Type your message here..." rows="1" aria-label="Type your message to chat with the AI companion"></textarea>
+                        <button class="btn-send" onclick="sendMessage()" id="sendBtn" aria-label="Send message">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+                    <div class="input-options">
+                        <button class="btn-option" onclick="toggleVoiceInput()" id="voiceInputBtn" aria-label="Toggle voice input">
+                            <i class="fas fa-microphone"></i> Voice
+                        </button>
+                        <button class="btn-option" onclick="toggleLanguage()" id="languageBtn" aria-label="Change language">
+                            <i class="fas fa-globe"></i> English
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <h2 class="section-title">Key Features</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3>Chat Anytime</h3>
+                    <p>Our AI chatbot provides companionship and support for grandparents who may be feeling lonely or isolated.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-microphone"></i>
+                    </div>
+                    <h3>Voice Support</h3>
+                    <p>Recognizes and generates speech. Simply call our domestic number—no extra charges.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>Multilingual</h3>
+                    <p>Supports most languages to ensure seniors can communicate in their preferred language.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Scam Protection</h3>
+                    <p>Helps detect scams and provides safety guidance to protect elderly users from fraud.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Non-judgmental</h3>
+                    <p>Doesn't judge, only supports. Express openly without judgment or censorship.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Health Insights</h3>
+                    <p>AI analyzes conversations to reveal early signs of dementia or other age-related illnesses.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <h2 class="section-title">Pricing</h2>
+            <p class="section-subtitle">🔥 30-day free trial of any plan.</p>
+            
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h3>Messengers</h3>
+                    <div class="price">
+                        <span class="currency">$</span>
+                        <span class="amount">10</span>
+                        <span class="period">/month</span>
+                    </div>
+                    <p class="billing">Billed monthly</p>
+                    <ul class="features-list">
+                        <li><i class="fas fa-check"></i> WhatsApp</li>
+                        <li><i class="fas fa-check"></i> Facebook Messenger</li>
+                        <li><i class="fas fa-check"></i> Text messages (SMS)</li>
+                    </ul>
+                    <button class="btn btn-primary" onclick="startTrial('messengers')">Start free trial</button>
+                </div>
+
+                <div class="pricing-card featured">
+                    <div class="badge">Most Popular</div>
+                    <h3>Calls + Messengers</h3>
+                    <div class="price">
+                        <span class="currency">$</span>
+                        <span class="amount">20</span>
+                        <span class="period">/month</span>
+                    </div>
+                    <p class="billing">Billed monthly</p>
+                    <ul class="features-list">
+                        <li><i class="fas fa-check"></i> WhatsApp</li>
+                        <li><i class="fas fa-check"></i> Facebook Messenger</li>
+                        <li><i class="fas fa-check"></i> Text messages (SMS)</li>
+                        <li><i class="fas fa-check"></i> <strong>Voice calls</strong></li>
+                    </ul>
+                    <button class="btn btn-primary" onclick="startTrial('calls')">Start free trial</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>SeniorTalk</h3>
+                    <p>Helpful AI chatbot for elderly people.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Product</h4>
+                    <ul>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                        <li><a href="#personas">Personas</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Help Center</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Terms of Use</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023-2025 SeniorTalk Inc. All rights reserved</p>
+                <p>2810 North Church Street, Wilmington, DE 19802 US | +1 302 600-15-43 | info@senior-talk.com</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modals -->
+    <div class="modal" id="trialModal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2>Start Your Free Trial</h2>
+            <form id="trialForm">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+                <div class="form-group">
+                    <label for="plan">Select Plan</label>
+                    <select id="plan" name="plan" required>
+                        <option value="messengers">Messengers - $10/month</option>
+                        <option value="calls">Calls + Messengers - $20/month</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="persona">Preferred Persona</label>
+                    <select id="persona" name="persona" required>
+                        <option value="mark">Mark Davis</option>
+                        <option value="jordan">Jordan Lee</option>
+                        <option value="ruth">Ruth Goldstein</option>
+                        <option value="david">David Thompson</option>
+                        <option value="emily">Emily Carter</option>
+                        <option value="margaret">Margaret O'Connor</option>
+                        <option value="samuel">Samuel Johnson</option>
+                        <option value="aisha">Aisha Patel</option>
+                        <option value="seniortalk">SeniorTalk</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-primary btn-large">Start Free Trial</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
